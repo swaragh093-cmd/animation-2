@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marc Jacobs - Runway</title>
+    <link rel="stylesheet" href="css/design.css">
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-top">
+        <div class="logo">MARC JACOBS</div>
+        <div class="top-links">
+          <span class="login">LOGIN</span>
+          <span class="cart">0</span>
+          <span class="cart-icon">🛒</span>
+        </div>
+      </div>
+      <nav class="navbar">
+        <div class="nav-brand">RUNWAY</div>
+        <div class="nav-title">THE MARC JACOBS WOODMARK</div>
+        <ul class="nav-menu">
+          <li><a href="#">COLLECTIONS</a></li>
+          <li><a href="#">PLATFORM</a></li>
+          <li><a href="#">LOOKBOOK</a></li>
+          <li><a href="#">BEAUTY</a></li>
+          <li><a href="#">ACCESSORIES</a></li>
+          <li><a href="#">RE MAKE</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="container">
+        <!-- Left Section -->
+        <section class="left-section">
+          <h1 class="season-title">SPRING SUMMER 2019</h1>
+          <p class="description">Purity washes and frequently on the air. The strongest seasonal fusion comes long right to them in music and entertainment with their classic.</p>
+          <div class="look-indicator">LOOK : <span id="look-number">01</span></div>
+        </section>
+
+        <!-- Runway Section -->
+        <section class="runway-section">
+          <div class="runway-lane">
+            <!-- Look 5 (Furthest Back) -->
+            <div class="runway-look look-5" data-look="05">
+              <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&q=80&w=800" alt="Look 5">
+            </div>
+
+            <!-- Look 4 (Far Back) -->
+            <div class="runway-look look-4" data-look="04">
+              <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=800" alt="Look 4">
+            </div>
+
+            <!-- Look 3 (Middle Ground) -->
+            <div class="runway-look look-3" data-look="03">
+              <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=800" alt="Look 3">
+            </div>
+
+            <!-- Look 2 (Foreground Left) -->
+            <div class="runway-look look-2" data-look="02">
+              <img src="images/look2.png" alt="Look 2">
+            </div>
+
+            <!-- Look 1 (Main Foreground Right) -->
+            <div class="runway-look look-1 active-focus" data-look="01">
+              <img src="images/look1.png" alt="Look 1">
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="common-js/script.js"></script>
+</body>
+</html>
